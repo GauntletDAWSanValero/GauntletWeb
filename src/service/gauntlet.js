@@ -8,7 +8,7 @@ const findAllInDex = (async () => {
 
 // Operación que devuelve un pokemon determinado
 const findMonInDex = (async (pokemon_name) => {
-    const result = await db('pokedex').select('*').where({name: pokemon_name}).first();
+    const result = await db('pokedex').select('*').where({pokemon_name: pokemon_name}).first();
     return result;
 });
 
