@@ -4,19 +4,19 @@ async function insertItems (req, res) {
     await Promise.all([
         db('items').insert({
             name: 'oran_berry',
-            description: 'Heals 10 HP once when HP falls under 50%, then it is consumed'
+            description: 'A held item that restores 10 HP in battle.'
         }),
         db('items').insert({
            name: 'potion',
-           description: 'Heals 20 HP, then it is consumed.'
+           description: 'Restores the HP of a Pokémon by 20 points.'
         }),
         db('items').insert({
             name: 'chilan_berry',
-            description: 'Halves damage taken from a Normal-type attack once, then it is consumed'
+            description: 'A held item that weakens one Normal-type move.'
         }),
         db('items').insert({
             name: 'bright_powder',
-            description: 'While equipped, precision of incoming moves is reduced to 90% of their original precision'
+            description: 'A held item that casts a glare to reduce accuracy.'
         }),
     ]);
 

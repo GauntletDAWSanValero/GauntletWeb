@@ -80,6 +80,7 @@ async function createTables(req, res) {
             table.integer("Base_SPA").notNullable();
             table.integer("Base_SPD").notNullable();
             table.integer("Base_SPE").notNullable();
+            table.boolean("Obtainable").defaultTo(false);
         });
     }
 
