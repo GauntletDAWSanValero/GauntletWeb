@@ -1,4 +1,4 @@
-import { findAllInDex, findMonInDex, registerPokemon, modifyPokemon, removePokemon } from '../service/gauntlet';
+import { findAllInDex, findMonInDex, registerPokemon, modifyPokemon, removePokemon } from '../service/gauntlet.js';
 
 // Operación que devuelve todos los pokemons de la base de datos
 const getPokedex = (async (req, res) => {

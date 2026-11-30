@@ -1,4 +1,4 @@
-const db = require("../configuration/database");
+import { db } from "../configuration/database.js";
 
 // función para crear las tablas si no las tienes creadas
 

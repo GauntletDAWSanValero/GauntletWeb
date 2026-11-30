@@ -1,8 +1,8 @@
-const db = require("../configuration/database");
+import { db } from "../configuration/database.js";
 
 /* todo: hay que insertar todos los demás datos, de momento esto solo borra los datos de type chart
     porqué no hay más datos insertados */
-// Borrar todos los datos de la tabla type_chart, el db().del() lo he encontrado en StackOverflow
+// Borrar todos los datos de la tabla type_chart y natures, el db().del() lo he encontrado en StackOverflow
 
 async function deleteTypeChart(req, res) {
     const type_chart_exists = await db.schema.hasTable("type_chart");

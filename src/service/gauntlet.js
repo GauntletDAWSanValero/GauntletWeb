@@ -1,4 +1,4 @@
-import db from '../configuration/database.js';
+import { db } from '../configuration/database.js';
 
 // Operación que devuelve todos los pokemon de la pokedex
 const findAllInDex = (async () => {

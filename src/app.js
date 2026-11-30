@@ -1,4 +1,3 @@
-// FIXME: import express from 'express'; can't be declared outside of a module
 import express from 'express';
 
 import { gauntletRouter } from './route/gauntlet.js';
