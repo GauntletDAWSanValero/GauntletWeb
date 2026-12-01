@@ -2,9 +2,10 @@
   "name": "gauntletweb",
   "version": "1.0.0",
   "description": "Proyecto primer trimestre para Marcas, Entornos y Bases de Datos",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/app.js"
   },
   "keywords": [],
   "author": "",

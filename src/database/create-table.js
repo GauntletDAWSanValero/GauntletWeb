@@ -1,4 +1,4 @@
-const db = require("../Configuration/Database");
+import { db } from "../configuration/database.js";
 
 // función para crear las tablas si no las tienes creadas
 
@@ -74,12 +74,13 @@ async function createTables(req, res) {
                 .inTable("type_chart")
                 .onDelete("CASCADE")
                 .onUpdate("Cascade");
-            table.integer("Base_HP").notNullable();
-            table.integer("Base_ATK").notNullable();
-            table.integer("Base_DEF").notNullable();
-            table.integer("Base_SPA").notNullable();
-            table.integer("Base_SPD").notNullable();
-            table.integer("Base_SPE").notNullable();
+            table.integer("base_hp").notNullable();
+            table.integer("base_atk").notNullable();
+            table.integer("base_def").notNullable();
+            table.integer("base_spa").notNullable();
+            table.integer("base_spd").notNullable();
+            table.integer("base_spe").notNullable();
+            table.boolean("obtainable").defaultTo(false);
         });
     }
 

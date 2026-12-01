@@ -1,7 +1,7 @@
-const knex = require("knex");
+import knex from 'knex';
 
 // Configuración de la base de datos: tipo, ubicación y otros parámetros
-const db = knex({
+export const db = knex({
     client: 'sqlite3',
     connection: {
         filename: 'gauntlet.db'
@@ -13,5 +13,3 @@ const db = knex({
         },
     },
 });
-
-module.exports = db;
