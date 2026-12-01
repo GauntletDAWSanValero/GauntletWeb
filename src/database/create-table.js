@@ -59,7 +59,7 @@ async function createTables(req, res) {
 
     if (!pokedex_exists) {
         await db.schema.createTable("pokedex", table => {
-            table.increments("pokemon_id").primary();
+            table.increments("species_id").primary();
             table.string("pokemon_name").notNullable();
             table
                 .integer("type_1_id")
@@ -105,6 +105,13 @@ async function createTables(req, res) {
     if (!pokemon_exists) {
         await db.schema.createTable("pokemon", table => {
             table.increments("pokemon_id").primary();
+            table
+                .integer("species_id")
+                .references("species_id")
+                .inTable("pokedex")
+                .onDelete("CASCADE")
+                .onUpdate("Cascade")
+                .notNullable();
             table.string("nickname").notNullable();
             table.integer("level").checkBetween([1, 100]).notNullable();
             table.integer("hp_iv").checkBetween([0, 31]).notNullable();
@@ -118,13 +125,15 @@ async function createTables(req, res) {
                 .references("nature_id")
                 .inTable("natures")
                 .onDelete("CASCADE")
-                .onUpdate("Cascade");
+                .onUpdate("Cascade")
+                .notNullable();
             table
                 .integer("ability_id")
                 .references("ability_id")
                 .inTable("abilities")
                 .onDelete("CASCADE")
-                .onUpdate("Cascade");
+                .onUpdate("Cascade")
+                .notNullable();
             table
                 .integer("item_id")
                 .references("item_id")
@@ -136,7 +145,8 @@ async function createTables(req, res) {
                 .references("location_id")
                 .inTable("wild_encounter_location")
                 .onDelete("CASCADE")
-                .onUpdate("Cascade");
+                .onUpdate("Cascade")
+                .notNullable();
             table
                 .integer("move_1_id")
                 .references("move_id")
