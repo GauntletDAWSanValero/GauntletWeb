@@ -8,7 +8,7 @@ gauntletRouter.get('/pokedex/:pokemon_name', getMonInDex);
 gauntletRouter.get('/pokemon', getBox);
 gauntletRouter.get('/pokemon/:nickname', getMonInBox)
 gauntletRouter.post('/pokemon', postPokemon);
-gauntletRouter.put('/pokemons/:pokemon', putPokemon);
+gauntletRouter.put('/pokemon/:nickname', putPokemon);
 gauntletRouter.delete('/pokemons/:pokemon', deletePokemon);
 
 export {
