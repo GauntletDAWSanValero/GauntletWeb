@@ -68,7 +68,7 @@ const putPokemon = (async (req, res) => {
 });
 
 const deletePokemon = (async (req, res) => {
-    await removePokemon() // todo: Aquí dentro pondremos el parámetro pokemon, que debería ser el nombre
+    await removePokemon(req.body.nickname)
 
     return res.status(204).json({})
 });
