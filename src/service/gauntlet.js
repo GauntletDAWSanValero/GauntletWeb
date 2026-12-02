@@ -12,11 +12,45 @@ const findMonInDex = (async (pokemon_name) => {
     return result;
 });
 
+// Operación que devuelve todos los pokemons en el PC
+const findAllInBox = async () => {
+    const result = await db('pokemon').select('*')
+    return result;
+}
+
+// Operación que devuelve un pokemon determinado en el PC
+const findMonInBox = async (nickname) => {
+    const result = await db('pokemon').select('*').where({nickname: nickname}).first();
+    return result;
+}
+
 // Operación que registra un nuevo pokemon en la base de datos
-const registerPokemon = (async (pokemon_name) => { // faltan los demás datos
-    const result = await db('pokedex').insert({
-        name: pokemon_name,
-        // aquí van los demás datos
+const registerPokemon = (async (
+        species_id,
+        nickname,
+        level,
+        hp_iv,
+        atk_iv,
+        def_iv,
+        spa_iv,
+        spd_iv,
+        spe_iv,
+        nature_id,
+        ability_id,
+        met_location_id) => {
+    const result = await db('pokemon').insert({
+        species_id: species_id,
+        nickname: nickname,
+        level: level,
+        hp_iv: hp_iv,
+        atk_iv: atk_iv,
+        def_iv: def_iv,
+        spa_iv: spa_iv,
+        spd_iv: spd_iv,
+        spe_iv: spe_iv,
+        nature_id: nature_id,
+        ability_id: ability_id,
+        met_location_id: met_location_id
     });
 
     return result;
@@ -41,6 +75,8 @@ const removePokemon = (async (pokemonName) => {
 export {
     findAllInDex,
     findMonInDex,
+    findAllInBox,
+    findMonInBox,
     registerPokemon,
     modifyPokemon,
     removePokemon,
