@@ -60,6 +60,7 @@ const registerPokemon = (async (
 });
 
 // Operación que modifica un pokemon en la base de datos
+// FIXME: los datos se insertan fuera de orden
 const modifyPokemon = (async (
         species_id,
         nickname,
