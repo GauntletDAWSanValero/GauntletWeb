@@ -103,8 +103,8 @@ const modifyPokemon = (async (
 });
 
 // Operación que elimina un pokemon de la base de datos
-const removePokemon = (async (pokemonName) => {
-    const result = await db('pokemon').del().where({ name: pokemonName });
+const removePokemon = (async (nickname) => {
+    const result = await db('pokemon').del().where({ nickname: nickname });
 
     return result;
 });
