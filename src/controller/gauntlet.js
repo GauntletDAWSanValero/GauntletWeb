@@ -50,7 +50,19 @@ const postPokemon = (async (req, res) => {
 
 // Operación que modifica un pokemon en la base de datos
 const putPokemon = (async (req, res) => {
-    await modifyPokemon() // todo: Aquí dentro pondremos los datos que tendrán los pokemon, y podremos modificar
+    await modifyPokemon(
+        req.body.species_id,
+        req.body.nickname,
+        req.body.level,
+        req.body.hp_iv,
+        req.body.atk_iv,
+        req.body.spa_iv,
+        req.body.spd_iv,
+        req.body.nature_id,
+        req.body.ability_id,
+        req.body.item_id,
+        req.body.met_location_id
+    );
 
     return res.status(204).json({});
 });
