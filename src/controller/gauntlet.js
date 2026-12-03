@@ -28,7 +28,6 @@ const getMonInBox = (async (req, res) => {
     return res.status(200).json(data);
 })
 
-// todo: Aquí dentro pondremos los datos que tendrán los pokemon
 // Operación que registra un nuevo pokemon en la base de datos
 const postPokemon = (async (req, res) => {
     await registerPokemon(
@@ -56,12 +55,18 @@ const putPokemon = (async (req, res) => {
         req.body.level,
         req.body.hp_iv,
         req.body.atk_iv,
+        req.body.def_iv,
         req.body.spa_iv,
         req.body.spd_iv,
+        req.body.spe_iv,
         req.body.nature_id,
         req.body.ability_id,
         req.body.item_id,
-        req.body.met_location_id
+        req.body.met_location_id,
+        req.body.move_1_id,
+        req.body.move_2_id,
+        req.body.move_3_id,
+        req.body.move_4_id
     );
 
     return res.status(204).json({});
