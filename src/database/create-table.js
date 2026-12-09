@@ -6,6 +6,7 @@ async function createTables(req, res) {
     const type_chart_exists = await db.schema.hasTable("type_chart");
     const pokedex_exists = await db.schema.hasTable("pokedex");
     const moves_exists = await db.schema.hasTable("moves");
+    const moves_pokemons = await db.schema.hasTable("moves_pokemon")
     const natures_exists = await db.schema.hasTable("natures");
     const abilities_exists = await db.schema.hasTable("abilities");
     const items_exists = await db.schema.hasTable("items");
@@ -102,6 +103,19 @@ async function createTables(req, res) {
         });
     }
 
+    if (!moves_pokemons) {
+        await db.schema.createTable("moves-pokemon", table => {
+            table
+                .integer("move_id")
+                .references("move_id")
+                .inTable("moves");
+            table
+                .integer("pokemon_id")
+                .references("pokemon_id")
+                .inTable("pokemon");
+        });
+    }
+
     if (!pokemon_exists) {
         await db.schema.createTable("pokemon", table => {
             table.increments("pokemon_id").primary();
@@ -147,30 +161,6 @@ async function createTables(req, res) {
                 .onDelete("CASCADE")
                 .onUpdate("Cascade")
                 .notNullable();
-            table
-                .integer("move_1_id")
-                .references("move_id")
-                .inTable("moves")
-                .onDelete("CASCADE")
-                .onUpdate("Cascade");
-            table
-                .integer("move_2_id")
-                .references("move_id")
-                .inTable("moves")
-                .onDelete("CASCADE")
-                .onUpdate("Cascade");
-            table
-                .integer("move_3_id")
-                .references("move_id")
-                .inTable("moves")
-                .onDelete("CASCADE")
-                .onUpdate("Cascade");
-            table
-                .integer("move_4_id")
-                .references("move_id")
-                .inTable("moves")
-                .onDelete("CASCADE")
-                .onUpdate("Cascade");
         })
     }
 
