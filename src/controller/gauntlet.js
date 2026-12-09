@@ -10,6 +10,11 @@ const getPokedex = (async (req, res) => {
 // Operación que devuelve un pokemon determinado
 const getMonInDex = (async (req, res) => {
     const data = await findMonInDex(req.params.pokemon_name);
+    if (pokedex[pokemon_name] === undefined) {
+        return res.status(404).json({
+            error: 'No se ha podido encontrar ese pokemon'
+        })
+    }
 
     return res.status(200).json(data);
 });
@@ -29,7 +34,7 @@ const postPokemon = (async (req, res) => {
         req.body.nature_id,
         req.body.ability_id,
         req.body.met_location_id);
-
+    
     return res.status(201).json({});
 });
 
@@ -43,8 +48,13 @@ const putPokemon = (async (req, res) => {
 
 const deletePokemon = (async (req, res) => {
     await removePokemon(req.body.nickname);
+    if (pokemon[nickname] === undefined) {
+        return res.status(404).json({
+            error: 'No se ha podido encontrar el pokemon'
+        });
+    }
 
-    return res.status(204).json({});
+    return res.status(204).end();
 });
 
 export {
