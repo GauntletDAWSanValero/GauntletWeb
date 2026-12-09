@@ -6,7 +6,7 @@ async function createTables(req, res) {
     const type_chart_exists = await db.schema.hasTable("type_chart");
     const pokedex_exists = await db.schema.hasTable("pokedex");
     const moves_exists = await db.schema.hasTable("moves");
-    const moves_pokemons = await db.schema.hasTable("moves_pokemon")
+    const moves_pokemons = await db.schema.hasTable("moves-pokemon");
     const natures_exists = await db.schema.hasTable("natures");
     const abilities_exists = await db.schema.hasTable("abilities");
     const items_exists = await db.schema.hasTable("items");
@@ -28,10 +28,16 @@ async function createTables(req, res) {
                 .notNullable()
                 .defaultTo("none")
                 .checkIn(["hp", "atk", "def", "spa", "spd", "spe", "none"]);
+            table.float("boosted_percentage")
+                .notNullable()
+                .checkIn([1.1, 1.0]);
             table.string("reduced_stat")
                 .notNullable()
                 .defaultTo("none")
                 .checkIn(["hp", "atk", "def", "spa", "spd", "spe", "none"]);
+            table.float("reduced_percentage")
+                .notNullable()
+                .checkIn([0.9, 1.0]);
         })
     }
 
@@ -134,6 +140,7 @@ async function createTables(req, res) {
             table.integer("spa_iv").checkBetween([0, 31]).notNullable();
             table.integer("spd_iv").checkBetween([0, 31]).notNullable();
             table.integer("spe_iv").checkBetween([0, 31]).notNullable();
+            table.date("caught").notNullable();
             table
                 .integer("nature_id")
                 .references("nature_id")

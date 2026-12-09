@@ -35,6 +35,7 @@ const registerPokemon = (async (
     spa_iv,
     spd_iv,
     spe_iv,
+    caught,
     nature_id,
     ability_id,
     met_location_id) => {
@@ -48,6 +49,7 @@ const registerPokemon = (async (
         spa_iv: spa_iv,
         spd_iv: spd_iv,
         spe_iv: spe_iv,
+        caught: caught,
         nature_id: nature_id,
         ability_id: ability_id,
         met_location_id: met_location_id
@@ -67,6 +69,7 @@ const modifyPokemon = (async (
         spa_iv,
         spd_iv,
         spe_iv,
+        caught,
         nature_id,
         ability_id,
         met_location_id,
@@ -85,6 +88,7 @@ const modifyPokemon = (async (
         spa_iv,
         spd_iv,
         spe_iv,
+        caught,
         nature_id,
         ability_id,
         met_location_id,
