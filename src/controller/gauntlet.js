@@ -118,10 +118,16 @@ const postPokemon = (async (req, res) => {
 
 // Operación que modifica un pokemon en la base de datos
 const putPokemon = (async (req, res) => {
+    const species = await db('pokedex').where({ species_id: req.body.species_id }).first();
     const nickname = await db('pokemon').where({ nickname: req.params.nickname }).first();
     const nature = await db('natures').where({ nature_id: req.body.nature_id }).first();
     const ability = await db('abilities').where({ ability_id: req.body.ability_id }).first();
     const met_location = await db('wild_encounter_location').where({ location_id: req.body.met_location_id }).first();
+    if (species === undefined) {
+        return res.status(404).json({
+            error: 'No se ha podido encontrar la especie de pokemon'
+        })
+    }
     if (nickname === undefined) {
         return res.status(404).json({
             error: 'No se ha podido encontrar el pokemon'
