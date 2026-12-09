@@ -15,6 +15,8 @@ module.exports = {
         "no-extra-semi": "error",
         "no-unused-vars": "warn",
         "no-console": "off",
-        "one-var": ["error", "never"]
+        "one-var": ["error", "never"],
+        "eol-last": ["error", "always"],
+        "no-trailing-spaces": "error"
     }
 };
