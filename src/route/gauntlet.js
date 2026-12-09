@@ -5,6 +5,8 @@ import { getPokedex, getMonInDex, postPokemon, putPokemon, deletePokemon } from 
 
 gauntletRouter.get('/pokedex', getPokedex);
 gauntletRouter.get('/pokedex/:pokemon_name', getMonInDex);
+gauntletRouter.get('/pokemon', getBox);
+gauntletRouter.get('/pokemon/:nickname', getMonInBox)
 gauntletRouter.post('/pokemon', postPokemon);
 gauntletRouter.put('/pokemon/:nickname', putPokemon);
 gauntletRouter.delete('/pokemon/:nickname', deletePokemon);
