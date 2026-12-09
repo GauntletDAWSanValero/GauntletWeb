@@ -20,6 +20,20 @@ const getMonInDex = (async (req, res) => {
     return res.status(200).json(data);
 });
 
+// Operacion que devuelve todos los pokemon de la caja
+const getBox = (async (req, res)=>{
+    const data = await findAllInBox();
+
+    return res.status(200).json(data);
+});
+
+// Operacoin que devuelve un pokemon determinado de la caja
+const getMonInBox = (async(req, res)=>{
+    const data =await findMonInBox(req.params.nickname);
+
+    return res.status(200).json(data);
+});
+
 // Operación que registra un nuevo pokemon en la base de datos
 const postPokemon = (async (req, res) => {
     const nickname = await db('pokemon').where({ nickname: req.body.nickname }).first();
@@ -94,7 +108,24 @@ const postPokemon = (async (req, res) => {
 // Operación que modifica un pokemon en la base de datos
 const putPokemon = (async (req, res) => {
     await modifyPokemon(
-    );
+        req.body.species_id,
+        req.body.nickname,
+        req.body.level,
+        req.body.hp_iv,
+        req.body.atk_iv,
+        req.body.def_iv,
+        req.body.spa_iv,
+        req.body.spd_iv,
+        req.body.spe_iv,
+        req.body.nature_id,
+        req.body.ability_id,
+        req.body.item_id,
+        req.body.met_location_id,
+        req.body.move_1_id,
+        req.body.move_2_id,
+        req.body.move_3_id,
+        req.body.move_4_id,
+        );
 
     return res.status(204).json({});
 });
