@@ -35,6 +35,49 @@ const postPokemon = (async (req, res) => {
         req.body.ability_id,
         req.body.met_location_id);
     
+    if (natures[nature_id] === undefined) {
+        return res.status(404).json({
+            error: 'No se ha podido encontrar la naturaleza'
+        });
+    }
+    if (abilities[ability_id] === undefined) {
+        return res.status(404).json({
+            error: 'No se ha podido encontrar la habilidad'
+        });
+    }
+    if (wild_locations[met_location_id] === undefined) {
+        return res.status(404).json({
+            error: 'No se ha podido encontrar la ubicación'
+        });
+    }
+    if (typeof nickname !== 'string' || nickname.length > 12 || nickname === "") {
+        return res.status(400).json({
+            error: 'Nickname debe ser un texto de 12 carácteres o menos'
+        });
+    }
+    if (typeof level !== 'number' || level < 1 || level > 100) {
+        return res.status(400).json({
+            error: 'El nivel debe ser mayor de cero y menor o igual a 100.'
+        });
+    }
+    if (typeof hp_iv !== 'number' || hp_iv < 0 || hp_iv > 31 ||
+        typeof atk_iv !== 'number' || atk_iv < 0 || atk_iv > 31 ||
+        typeof def_iv !== 'number' || def_iv < 0 || def_iv > 31 ||
+        typeof spa_iv !== 'number' || spa_iv < 0 || spa_iv > 31 ||
+        typeof spd_iv !== 'number' || spd_iv < 0 || spd_iv > 31 ||
+        typeof spe_iv !== 'number' || spe_iv < 0 || spe_iv > 31 ) {
+        return res.status(400).json({
+            error: 'Las IVs tienen que ser numeros mayores o iguales a 0 y menores o iguales a 31'
+        });
+    }
+    if (typeof nature_id !== 'number' || nature_id < 1 ||
+        typeof ability_id !== 'number' || ability_id < 1 ||
+        typeof met_location_id !== 'number' || met_location_id < 1) {
+        return res.status(400).json({
+            error: 'Las ids de naturaleza, habilidad y ubicación tienen que ser números mayores de 0'
+        });
+    }
+
     return res.status(201).json({});
 });
 
