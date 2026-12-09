@@ -14,18 +14,18 @@ const findMonInDex = (async (pokemon_name) => {
 
 // Operación que registra un nuevo pokemon en la base de datos
 const registerPokemon = (async (
-        species_id,
-        nickname,
-        level,
-        hp_iv,
-        atk_iv,
-        def_iv,
-        spa_iv,
-        spd_iv,
-        spe_iv,
-        nature_id,
-        ability_id,
-        met_location_id) => {
+    species_id,
+    nickname,
+    level,
+    hp_iv,
+    atk_iv,
+    def_iv,
+    spa_iv,
+    spd_iv,
+    spe_iv,
+    nature_id,
+    ability_id,
+    met_location_id) => {
     const result = await db('pokemon').insert({
         species_id: species_id,
         nickname: nickname,

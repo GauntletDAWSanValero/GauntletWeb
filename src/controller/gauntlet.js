@@ -42,9 +42,9 @@ const putPokemon = (async (req, res) => {
 });
 
 const deletePokemon = (async (req, res) => {
-    await removePokemon(req.body.nickname)
+    await removePokemon(req.body.nickname);
 
-    return res.status(204).json({})
+    return res.status(204).json({});
 });
 
 export {
