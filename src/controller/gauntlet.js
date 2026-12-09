@@ -109,6 +109,7 @@ const postPokemon = (async (req, res) => {
         req.body.spa_iv,
         req.body.spd_iv,
         req.body.spe_iv,
+        req.body.caught,
         req.body.nature_id,
         req.body.ability_id,
         req.body.met_location_id);
@@ -186,6 +187,7 @@ const putPokemon = (async (req, res) => {
         req.body.spa_iv,
         req.body.spd_iv,
         req.body.spe_iv,
+        req.body.caught,
         req.body.nature_id,
         req.body.ability_id,
         req.body.item_id,

@@ -1,0 +1,385 @@
+{
+  "info": {
+    "_postman_id": "46f2da3b-4bf1-4573-8260-c960e8d1d4a1",
+    "name": "PokedexTableCRUD",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58614085",
+    "_collection_link": "https://go.postman.co/collection/58614085-46f2da3b-4bf1-4573-8260-c960e8d1d4a1?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "get toda la pokedex",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/pokedex",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokedex"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get un pokemon de la pokedex",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/pokedex/pidgey",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokedex",
+            "pidgey"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get un pokemon de la pokedex que no existe",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/pokedex/pikachu",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokedex",
+            "pikachu"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "post un pokemon",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"species_id\": 1,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 5,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/pokemon",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get todos los pokemon",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/pokemon",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get un pokemon de los pokemon",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/pokemon/Ash Ketchum",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon",
+            "Ash Ketchum"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get un pokemon de los pokemon que no existe",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/pokemon/Misty",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon",
+            "Misty"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "post un pokemon con nickname demasiado largo",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"BrockRockTypeGymLeader\",\r\n    \"level\": 20,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/pokemon",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "post un pokemon con letra en nivel",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"Brock\",\r\n    \"level\": \"Mil\",\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/pokemon",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "post un pokemon con iv mayor de 31",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"Surge\",\r\n    \"level\": 20,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 1000,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/pokemon",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "post un pokemon que ya existe",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 20,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/pokemon",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "put un pokemon cambiando su nivel y especie",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"species_id\": 2,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 18,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"10/10/2026\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/pokemon/Ash Ketchum",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon",
+            "Ash Ketchum"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "put un pokemon a una especie que no existe",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"species_id\": 9,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 18,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/pokemon/Ash Ketchum",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon",
+            "Ash Ketchum"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete pokemon que no existe",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"SantiEsElMejor\",\r\n    \"level\": 21,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"item_id\": 1,\r\n    \"met_location_id\": 3\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/pokemon/pepe",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon",
+            "pepe"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete pokemon",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"SantiEsElMejor\",\r\n    \"level\": 21,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"item_id\": 1,\r\n    \"met_location_id\": 3\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/pokemon/Ash Ketchum",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon",
+            "Ash Ketchum"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
