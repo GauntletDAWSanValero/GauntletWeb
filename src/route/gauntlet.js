@@ -1,7 +1,7 @@
 import express from 'express';
 const gauntletRouter = express.Router();
 
-import { getPokedex, getMonInDex, postPokemon, putPokemon, deletePokemon } from '../controller/gauntlet.js';
+import { getPokedex, getBox, getMonInBox, getMonInDex, postPokemon, putPokemon, deletePokemon } from '../controller/gauntlet.js';
 
 gauntletRouter.get('/pokedex', getPokedex);
 gauntletRouter.get('/pokedex/:pokemon_name', getMonInDex);

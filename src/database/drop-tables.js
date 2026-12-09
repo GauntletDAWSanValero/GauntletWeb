@@ -6,6 +6,7 @@ async function dropTables(req, res) {
     const type_chart_exists = await db.schema.hasTable("type_chart");
     const pokedex_exists = await db.schema.hasTable("pokedex");
     const moves_exists = await db.schema.hasTable("moves");
+    const moves_pokemons = await db.schema.hasTable("moves-pokemon")
     const natures_exists = await db.schema.hasTable("natures");
     const abilities_exists = await db.schema.hasTable("abilities");
     const items_exists = await db.schema.hasTable("items");
