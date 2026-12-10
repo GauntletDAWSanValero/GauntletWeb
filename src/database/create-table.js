@@ -141,6 +141,7 @@ async function createTables(req, res) {
             table.integer("spd_iv").checkBetween([0, 31]).notNullable();
             table.integer("spe_iv").checkBetween([0, 31]).notNullable();
             table.date("caught").notNullable();
+            table.string("gender").checkIn(["female", "male"]).notNullable();
             table
                 .integer("nature_id")
                 .references("nature_id")
