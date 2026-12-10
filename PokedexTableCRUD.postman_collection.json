@@ -73,7 +73,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"species_id\": 1,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 5,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "raw": "{\r\n    \"species_id\": 1,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 5,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"gender\": \"male\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -160,7 +160,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"BrockRockTypeGymLeader\",\r\n    \"level\": 20,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"BrockRockTypeGymLeader\",\r\n    \"level\": 20,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"gender\": \"male\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -188,7 +188,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"Brock\",\r\n    \"level\": \"Mil\",\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"Brock\",\r\n    \"level\": \"Mil\",\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"gender\": \"male\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -216,7 +216,35 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"Surge\",\r\n    \"level\": 20,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 1000,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"Surge\",\r\n    \"level\": 20,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 1000,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"gender\": \"male\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/pokemon",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "post un pokemon con un género inválido",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 20,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"gender\": \"non-binary\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -244,7 +272,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 20,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "raw": "{\r\n    \"species_id\": 4,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 20,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"gender\": \"male\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -272,7 +300,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"species_id\": 2,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 18,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"10/10/2026\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "raw": "{\r\n    \"species_id\": 2,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 18,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"10/10/2026\",\r\n    \"gender\": \"male\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -301,7 +329,36 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"species_id\": 9,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 18,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "raw": "{\r\n    \"species_id\": 9,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 18,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"gender\": \"male\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/pokemon/Ash Ketchum",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "pokemon",
+            "Ash Ketchum"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "put un pokemon con un género inválido",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"species_id\": 2,\r\n    \"nickname\": \"Ash Ketchum\",\r\n    \"level\": 18,\r\n    \"hp_iv\": 31,\r\n    \"atk_iv\": 31,\r\n    \"def_iv\": 31,\r\n    \"spa_iv\": 31,\r\n    \"spd_iv\": 31,\r\n    \"spe_iv\": 31,\r\n    \"caught\": \"2026-10-10\",\r\n    \"gender\": \"non-binary\",\r\n    \"nature_id\": 2,\r\n    \"ability_id\": 7,\r\n    \"met_location_id\": 3,\r\n    \"move_1_id\": null,\r\n    \"move_2_id\": null,\r\n    \"move_3_id\": null,\r\n    \"move_4_id\": null\r\n}",
           "options": {
             "raw": {
               "language": "json"
