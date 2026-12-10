@@ -199,6 +199,7 @@ const putPokemon = (async (req, res) => {
         req.body.spd_iv,
         req.body.spe_iv,
         req.body.caught,
+        req.body.gender,
         req.body.nature_id,
         req.body.ability_id,
         req.body.item_id,
