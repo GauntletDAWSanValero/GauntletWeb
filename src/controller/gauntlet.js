@@ -71,6 +71,11 @@ const postPokemon = (async (req, res) => {
             error: 'No se ha podido encontrar la ubicación'
         });
     }
+    if (req.body.gender !== 'female' && req.body.gender !== 'male') {
+        return res.status(400).json({
+            error: 'El género debe ser "female" o "male"'
+        });
+    }
     if (typeof req.body.nickname !== 'string' || req.body.nickname.length > 12 || req.body.nickname === "") {
         return res.status(400).json({
             error: 'Nickname debe ser un texto de 12 carácteres o menos'
@@ -98,7 +103,7 @@ const postPokemon = (async (req, res) => {
             error: 'Las ids de naturaleza, habilidad y ubicación tienen que ser números mayores de 0'
         });
     }
-    
+
     await registerPokemon(
         req.body.species_id,
         req.body.nickname,
@@ -110,6 +115,7 @@ const postPokemon = (async (req, res) => {
         req.body.spd_iv,
         req.body.spe_iv,
         req.body.caught,
+        req.body.gender,
         req.body.nature_id,
         req.body.ability_id,
         req.body.met_location_id);
@@ -147,6 +153,11 @@ const putPokemon = (async (req, res) => {
     if (met_location === undefined) {
         return res.status(404).json({
             error: 'No se ha podido encontrar la ubicación'
+        });
+    }
+    if (req.body.gender !== 'female' && req.body.gender !== 'male') {
+        return res.status(400).json({
+            error: 'El género debe ser "female" o "male"'
         });
     }
     if (typeof req.body.nickname !== 'string' || req.body.nickname.length > 12 || req.body.nickname === "") {
@@ -188,6 +199,7 @@ const putPokemon = (async (req, res) => {
         req.body.spd_iv,
         req.body.spe_iv,
         req.body.caught,
+        req.body.gender,
         req.body.nature_id,
         req.body.ability_id,
         req.body.item_id,
@@ -205,7 +217,7 @@ const deletePokemon = (async (req, res) => {
             error: 'No se ha podido encontrar el pokemon'
         });
     }
-    
+
     await removePokemon(req.params.nickname);
 
     return res.status(204).end();
