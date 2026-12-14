@@ -16,4 +16,4 @@ Para que funcione el backend, se deben instalar dependencias con el siguiente co
    
 Todo el código se puede verificar mediante la colección de Postman adjunta
 
-Para que funcione el frontend, el codigo debe de confiar en la carpeta para poder lanzar el frontend con la opcion "Go Live".
+Para que funcione el frontend, el codigo debe de confiar en la carpeta para poder lanzar el frontend con la opcion "Go Live". En caso de no tener esa extensión, se puede abrir los archivos .html desde tu explorador de archivos, la conexión entre ficheros se mantiene.
